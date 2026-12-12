@@ -1,0 +1,21 @@
+{
+  "name": "bauhaus-wall",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 8170",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@iwer/devui": "^2.9.2",
+    "@iwer/sem": "^2.9.2",
+    "iwer": "^2.9.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@webxr-input-profiles/assets": "^1.0.20",
+    "vite": "^8.4.2"
+  },
+  "license": "MIT"
+}
